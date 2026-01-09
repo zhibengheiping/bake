@@ -1,0 +1,14 @@
+name: ci
+
+on:
+  push:
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - run: pip install .
+    - run: |
+        cd test
+        python -m doctest main.py

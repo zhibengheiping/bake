@@ -1,0 +1,29 @@
+[project]
+name = "bake"
+version = "0.1.0"
+license = {text = "AGPL-3.0-only"}
+authors = [{name="直崩黑屏"}]
+description = "tiny build system inspired by ninja"
+requires-python = ">=3.11"
+
+classifiers = [
+    "Topic :: Software Development :: Build Tools",
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: GNU Affero General Public License v3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: MacOS :: MacOS X",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project.urls]
+Homepage = "https://github.com/zhibengheiping/bake"
+
+[project.scripts]
+bake = "bake:main"
